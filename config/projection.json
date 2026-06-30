@@ -1,0 +1,46 @@
+{
+  "fields": [
+    {
+      "path": "candidate_id",
+      "from": "candidate_id",
+      "required": true
+    },
+    {
+      "path": "full_name",
+      "from": "full_name",
+      "required": true
+    },
+    {
+      "path": "primary_email",
+      "from": "emails[0]"
+    },
+    {
+      "path": "phone",
+      "from": "phones[0]",
+      "normalize": "E164"
+    },
+    {
+      "path": "headline",
+      "from": "headline"
+    },
+    {
+      "path": "location",
+      "from": "location"
+    },
+    {
+      "path": "skills",
+      "from": "skills[].name",
+      "normalize": "canonical"
+    },
+    {
+      "path": "years_experience",
+      "from": "years_experience"
+    },
+    {
+      "path": "education",
+      "from": "education"
+    }
+  ],
+  "include_confidence": true,
+  "on_missing": "null"
+}
